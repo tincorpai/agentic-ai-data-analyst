@@ -1,0 +1,108 @@
+{
+    "1_descriptive_statistics": {
+        "bill_length_mm": {
+            "count": 342.0,
+            "mean": 43.9219,
+            "std": 5.4596,
+            "min": 32.1,
+            "25%": 39.225,
+            "50%": 44.45,
+            "75%": 48.5,
+            "max": 59.6,
+            "median": 44.45,
+            "variance": 29.8071,
+            "skewness": 0.0531,
+            "kurtosis": -0.876
+        },
+        "bill_depth_mm": {
+            "count": 342.0,
+            "mean": 17.1512,
+            "std": 1.9748,
+            "min": 13.1,
+            "25%": 15.6,
+            "50%": 17.3,
+            "75%": 18.7,
+            "max": 21.5,
+            "median": 17.3,
+            "variance": 3.8998,
+            "skewness": -0.1435,
+            "kurtosis": -0.9069
+        },
+        "flipper_length_mm": {
+            "count": 342.0,
+            "mean": 200.9152,
+            "std": 14.0617,
+            "min": 172.0,
+            "25%": 190.0,
+            "50%": 197.0,
+            "75%": 213.0,
+            "max": 231.0,
+            "median": 197.0,
+            "variance": 197.7318,
+            "skewness": 0.3457,
+            "kurtosis": -0.9843
+        },
+        "body_mass_g": {
+            "count": 342.0,
+            "mean": 4201.7544,
+            "std": 801.9545,
+            "min": 2700.0,
+            "25%": 3550.0,
+            "50%": 4050.0,
+            "75%": 4750.0,
+            "max": 6300.0,
+            "median": 4050.0,
+            "variance": 643131.0773,
+            "skewness": 0.4703,
+            "kurtosis": -0.7192
+        },
+        "year": {
+            "count": 344.0,
+            "mean": 2008.0291,
+            "std": 0.8184,
+            "min": 2007.0,
+            "25%": 2007.0,
+            "50%": 2008.0,
+            "75%": 2009.0,
+            "max": 2009.0,
+            "median": 2008.0,
+            "variance": 0.6697,
+            "skewness": -0.0537,
+            "kurtosis": -1.5049
+        }
+    },
+    "2_missing_value_analysis": {
+        "sex": {
+            "missing_count": 11,
+            "missing_percentage": 3.1977
+        },
+        "bill_depth_mm": {
+            "missing_count": 2,
+            "missing_percentage": 0.5814
+        },
+        "flipper_length_mm": {
+            "missing_count": 2,
+            "missing_percentage": 0.5814
+        },
+        "bill_length_mm": {
+            "missing_count": 2,
+            "missing_percentage": 0.5814
+        },
+        "body_mass_g": {
+            "missing_count": 2,
+            "missing_percentage": 0.5814
+        },
+        "island": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "species": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "year": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        }
+    }
+}

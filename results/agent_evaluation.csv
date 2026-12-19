@@ -1,0 +1,8 @@
+question,expected_tool,selected_tools,correct
+Calculate descriptive statistics.,descriptive_statistics,descriptive_statistics,True
+Identify missing values.,missing_value_analysis,missing_value_analysis,True
+Detect outliers using the IQR method.,detect_outliers,detect_outliers,True
+Calculate the correlation matrix.,correlation_analysis,correlation_analysis,True
+Test Pearson correlation between body_mass_g and flipper_length_mm.,pearson_correlation_test,"missing_value_analysis, pearson_correlation_test",True
+Perform Welch's t-test for body_mass_g by sex.,independent_ttest,"missing_value_analysis, independent_ttest",True
+Perform a chi-square test between species and island.,chi_square_test,chi_square_test,True
